@@ -11,3 +11,5 @@ Work with the JavaScript Vue framework by creating a simple, styled application 
 
 ![Project screenshot](image.png)
 
+![task 10](image-1.png)
+
